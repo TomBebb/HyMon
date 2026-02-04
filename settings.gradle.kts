@@ -1,4 +1,4 @@
-rootProject.name = "dev.hytalemodding"
+rootProject.name = "dev.thc.hymon"
 
 plugins {
     // See documentation on https://scaffoldit.dev
@@ -22,7 +22,7 @@ hytale {
 
     manifest {
         Group = "HytaleModding"
-        Name = "ExamplePlugin"
+        Name = "HyMon"
         Main = "dev.hytalemodding.ExamplePlugin"
     }
 }

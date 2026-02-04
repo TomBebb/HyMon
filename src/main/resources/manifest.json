@@ -1,18 +1,18 @@
 {
     "Group": "HytaleModding",
-    "Name": "ExamplePlugin",
+    "Name": "HyMon",
     "Version": "0.0.0",
     "Description": "Description of your plugin",
     "Authors": [
         {
-            "Name": "Your Name",
-            "Email": "your.email@example.com",
-            "Url": "https://your-website.com"
+            "Name": "Tom D Bebbington",
+            "Email": "tombebb@protonmail.com",
+            "Url": "https://github.com/TomBebb"
         }
     ],
     "Website": "https://your-plugin-website.com",
     "DisabledByDefault": false,
-    "IncludesAssetPack": false,
+    "IncludesAssetPack": true,
     "Dependencies": {},
     "OptionalDependencies": {},
     "ServerVersion": "*",
